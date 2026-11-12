@@ -1,0 +1,18 @@
+# Configuración para desplegar las Edge Functions con la CLI de Supabase.
+# Todas validan la sesión ellas mismas (getCaller) o son públicas por diseño (go), por eso verify_jwt = false.
+project_id = "resenas-nfc-qr"
+
+[functions.go]
+verify_jwt = false
+
+[functions.admin-users]
+verify_jwt = false
+
+[functions.admin-status]
+verify_jwt = false
+
+[functions.chat]
+verify_jwt = false
+
+[functions.google-oauth]
+verify_jwt = false
